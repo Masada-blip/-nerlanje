@@ -104,4 +104,3 @@ The language has two basic color descriptors: “dark” and “light.” Other 
 ## Other features
 
 ÌnerLanje can be used without prepositions. The language is intended to favor open syllables and function words that blend smoothly with its overall sound.
-```
