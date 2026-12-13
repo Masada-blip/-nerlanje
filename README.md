@@ -9,7 +9,7 @@ My third or fourth language. Don't remember I created it after proto-goblins or 
 
 ## Origin
 
-ÌnerLanje was created at the request of my friend @Emndms as a cipher language, so we could communicate without other people understanding us. The language did not receive further development.
+ÌnerLanje was created at the request of my friend @Emndms (https://t.me/Emndms) as a cipher language, so we could communicate without other people understanding us. The language did not receive further development.
 
 ## Alphabet and pronunciation
 
