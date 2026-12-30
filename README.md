@@ -1,7 +1,7 @@
 
 My third or fourth language. Don't remember I created it after proto-goblins or not.
 
-> * If you’d like me to create a constructed language for you, we can discuss it. Here’s how to contact me:
+> Contact me:
 >
 > Telegram — https://t.me/ZunroizArchiver
 >
